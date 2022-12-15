@@ -4,7 +4,7 @@ League of Legends is a popular competitive multiplayer game that pits two teams 
 
 # Wrangling Data
 
-Like I said I will using the riot API. I got a database of 10,000 games with 100,000 players. The Riot API allows you to get alot of information on each of the players. Besides seeing the who won and who lost, there are over 100 other features. We are going to decision tree to see which ones are most important. To those who are experienced with the game, it is possible to guess the most important features. But first let's see how to get all this data.
+Like I said I will using the riot API. I got a database of 10k games with 100k players. The Riot API allows you to get alot of information on each of the players. Besides seeing the who won and who lost, there are over 100 other features. We are going to decision tree to see which ones are most important. To those who are experienced with the game, it is possible to guess the most important features. But first let's see how to get all this data.
 
 
 ![image](https://user-images.githubusercontent.com/112825860/207808070-d106c4a4-e3d7-43eb-86b3-51c7e6308aeb.png)
@@ -76,9 +76,14 @@ Here's the code to make those graphs:
 
 # Hypothesis testing
 
+This should be simple with sklearn:
 ![image](https://user-images.githubusercontent.com/112825860/207824789-4e1c6474-91f6-4a86-a145-6683745b1250.png)
 
 ![image](https://user-images.githubusercontent.com/112825860/207825555-1388fa16-e7d0-4172-97a5-ecf42a872b24.png)
+
+![image](https://user-images.githubusercontent.com/112825860/207828332-8b11ae4c-c973-4425-85f4-ba30b0e904d2.png)
+
+![image](https://user-images.githubusercontent.com/112825860/207828390-0c21505b-f5f5-4e05-971f-69fd26ad0db3.png)
 
 
 
