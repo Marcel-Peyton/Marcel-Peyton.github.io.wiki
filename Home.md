@@ -1,6 +1,6 @@
-**Predicting who wins in League Of Legends**
+**Determining who wins in League Of Legends**
 
-League of Legends is a popular competitive multiplayer game that pits two teams of 5 against each other with the objective being to destroy the others nexus. The game has over a 100 playable characters with each and millions of players there’s a lot to consider when determining who will win. Using the Riot API, I am going to predict who will win.
+League of Legends is a popular competitive multiplayer game that pits two teams of 5 against each other with the objective being to destroy the others nexus. The game has over a 100 playable characters with each and millions of players there’s a lot to consider when determining who will win. Using the Riot API, I am going to determine who has won a game based on their stats in the game.
 
 # Wrangling Data
 
@@ -39,11 +39,12 @@ Let's see what the results are without information from the map.
 
 Accuracy dropped by 13% down to 80% 
 
-Despite League of Legends being a team game, this decision determines who wins individually. Without looking at turret takedowns, the most important feature is bounty level which is a measurement of how dominating the player is. 
+Despite League of Legends being a team game, this decision determines who wins individually. Without looking at turret takedowns, the most important feature is bounty level which is a measurement of how dominating the player is. Even before we removed turret takedowns, bounty level and gold earned was very important features to know whether someone won. 
 ![image](https://user-images.githubusercontent.com/112825860/207818604-a9fd1a16-3ecb-4d26-a1e4-ee38abe9286b.png)
 
 ![image](https://user-images.githubusercontent.com/112825860/207818938-8676eb14-7a3b-4ba5-987f-b2302a70fb38.png)
 
+These decision trees are huge. We just looked at the first few depths of them and judging from that we can determine what are the most important things to look at to determine if someone won their game or not.  
 # Exploration
 Let's see more of the data we are working with and what type of players we have. 
 
@@ -86,6 +87,24 @@ This should be simple with sklearn:
 
 ![image](https://user-images.githubusercontent.com/112825860/207828604-efeec553-1608-4203-8cd7-7f308f6ad090.png)
 
+# Is there a difference between High and Low Rank
+
+We are going to run through the decision tree again expect we are going to do one only considering Gold and under and Platinum to Master. 
+![image](https://user-images.githubusercontent.com/112825860/207838711-9ec9970b-ef3a-4563-8bd0-88c48b705a23.png)
+
+### Iron to Gold 
+
+![image](https://user-images.githubusercontent.com/112825860/207838953-c88a0b1f-cb8a-4b96-a682-372286748c89.png)
+![image](https://user-images.githubusercontent.com/112825860/207839004-c0f9007a-bd1b-458c-9432-a698961058b5.png)
+
+### Platinum to Masters
+
+![image](https://user-images.githubusercontent.com/112825860/207839138-8588e8b9-e101-4e4f-bffe-8e956e9e5821.png)
+![image](https://user-images.githubusercontent.com/112825860/207839203-f7ba961b-fe2d-4bd2-8e0e-4d4d796d7e00.png)
+
+
+
+
 # Communication of Results
 
-When is comes to predicting 
+When is comes to determining if a player is a winner or not it is clear that turret takedowns are the most important. This makes a lot of sense because that is the only way to win a game of League of Legends without a surrender. When we get rid of that, the predictions get significantly worse by dropping 13%. League of Legends is a very complicated game for a computer to understand having countless of variables that can determine a winners and losers. I also went into Riot's API and how they have so much information available to all players. This information is so potent that op.gg (an extremely popular site which stores every single players stats and match history) is not only entirely reliant on this robust API but also directly supported by Riot. Most the data collection required days of waiting for results given an extremely large sample size of 10k games with 100k players. 
