@@ -30,5 +30,44 @@ We can see from these features the most important feature is turrets being destr
 
  ### Improved Decision Tree
 Here's the features we removed everything else is the same as the first. 
+
 ![image](https://user-images.githubusercontent.com/112825860/207818197-a814c3d6-329e-4f08-8db4-9be9825612ed.png)
+
+Let's see what the results are without information from the map. 
+
+![image](https://user-images.githubusercontent.com/112825860/207818421-716ce8b5-e7c1-41f2-a80e-db66f18b4003.png)
+
+Accuracy dropped by 13% down to 80% 
+
+Despite League of Legends being a team game, this decision determines who wins individually. Without looking at turret takedowns, the most important feature is bounty level which is a measurement of how dominating the player is. 
+![image](https://user-images.githubusercontent.com/112825860/207818604-a9fd1a16-3ecb-4d26-a1e4-ee38abe9286b.png)
+
+![image](https://user-images.githubusercontent.com/112825860/207818938-8676eb14-7a3b-4ba5-987f-b2302a70fb38.png)
+
+
+Let's see more of the data we are working with and what type of players we have. 
+
+![image](https://user-images.githubusercontent.com/112825860/207819523-3c934e2a-be11-43ba-b8b8-f8953d069f93.png)
+
+We took a 28k sample of the data and as shown most players are in Bronze. League of Legends is a player vs player game and the enemy is often an obstacle to progressing towards a win. So eliminating enemy players is very valuable. Let's go into depth on getting kills vs win rate. 
+
+![image](https://user-images.githubusercontent.com/112825860/207821440-f70c5fc8-ff25-43a8-9fbf-5a6b1277467d.png)
+
+The graph above shows for the players who got the achievement as percentage of those players winning. The most impressive achievements offer high win-rates if achieved in a game. Let's place them next to rarity. 
+
+![image](https://user-images.githubusercontent.com/112825860/207821909-03e126bf-efa3-4579-82d9-2f9cb7fc07d5.png)
+
+It is interesting to note Quadra, Penta, and Legendary kills boasts higher win rates the the predictions made in the decision tree. Despite being extremely rare, looking for these achievements is a good way to determine whether a player won or not. 
+
+Here's the code to make those graphs:
+![image](https://user-images.githubusercontent.com/112825860/207822486-81949fe1-6637-49d5-8718-1ce86a4e7570.png)
+![image](https://user-images.githubusercontent.com/112825860/207822570-b2223221-a980-42b5-80a1-5a98b780987d.png)
+![image](https://user-images.githubusercontent.com/112825860/207822623-da6ceaee-751c-410a-9a27-d2fe44d346a1.png)
+![image](https://user-images.githubusercontent.com/112825860/207822680-bc8dc374-6143-4486-af8a-753e4edaad88.png)
+![image](https://user-images.githubusercontent.com/112825860/207822781-ee61ef08-22a7-4b44-a629-873f4ea01adf.png)
+![image](https://user-images.githubusercontent.com/112825860/207822850-ba9682e6-528e-429b-bb27-fe3da8999a89.png)
+
+
+
+
 
