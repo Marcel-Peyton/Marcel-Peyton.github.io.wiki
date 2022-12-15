@@ -44,7 +44,7 @@ Despite League of Legends being a team game, this decision determines who wins i
 
 ![image](https://user-images.githubusercontent.com/112825860/207818938-8676eb14-7a3b-4ba5-987f-b2302a70fb38.png)
 
-
+# Exploration
 Let's see more of the data we are working with and what type of players we have. 
 
 ![image](https://user-images.githubusercontent.com/112825860/207819523-3c934e2a-be11-43ba-b8b8-f8953d069f93.png)
@@ -84,7 +84,7 @@ This should be simple with sklearn:
 
 ![image](https://user-images.githubusercontent.com/112825860/207828332-8b11ae4c-c973-4425-85f4-ba30b0e904d2.png)
 
-![image](https://user-images.githubusercontent.com/112825860/207828390-0c21505b-f5f5-4e05-971f-69fd26ad0db3.png)
+![image](https://user-images.githubusercontent.com/112825860/207828604-efeec553-1608-4203-8cd7-7f308f6ad090.png)
 
 
 
