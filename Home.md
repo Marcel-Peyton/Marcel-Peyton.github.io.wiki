@@ -1,4 +1,5 @@
 **Determining who wins in League Of Legends**
+
 by Marcel Peyton
 
 League of Legends is a popular competitive multiplayer game that pits two teams of 5 against each other with the objective being to destroy the others nexus. The game has over a 100 playable characters with each and millions of players there’s a lot to consider when determining who will win. Using the Riot API, I am going to determine who has won a game based on their stats in the game. Here's the documentation I used: https://riot-watcher.readthedocs.io/en/latest/
