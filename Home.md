@@ -77,6 +77,7 @@ Here's the code to make those graphs:
 # Hypothesis testing
 
 This should be simple with sklearn:
+
 ![image](https://user-images.githubusercontent.com/112825860/207824789-4e1c6474-91f6-4a86-a145-6683745b1250.png)
 
 ![image](https://user-images.githubusercontent.com/112825860/207825555-1388fa16-e7d0-4172-97a5-ecf42a872b24.png)
