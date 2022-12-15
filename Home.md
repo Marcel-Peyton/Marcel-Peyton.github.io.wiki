@@ -94,17 +94,38 @@ We are going to run through the decision tree again expect we are going to do on
 
 ### Iron to Gold 
 
-![image](https://user-images.githubusercontent.com/112825860/207838953-c88a0b1f-cb8a-4b96-a682-372286748c89.png)
-![image](https://user-images.githubusercontent.com/112825860/207839004-c0f9007a-bd1b-458c-9432-a698961058b5.png)
+![image](https://user-images.githubusercontent.com/112825860/207844406-49e83699-4edf-43fe-a735-bca6d0e77370.png)
+![image](https://user-images.githubusercontent.com/112825860/207844461-902f33f9-9f0c-4693-a420-9d83af098323.png)
+
 
 ### Platinum to Masters
 
-![image](https://user-images.githubusercontent.com/112825860/207839138-8588e8b9-e101-4e4f-bffe-8e956e9e5821.png)
-![image](https://user-images.githubusercontent.com/112825860/207839203-f7ba961b-fe2d-4bd2-8e0e-4d4d796d7e00.png)
+![image](https://user-images.githubusercontent.com/112825860/207844535-6aa97812-f3c5-4537-88f1-91acd0b01d90.png)
+![image](https://user-images.githubusercontent.com/112825860/207844582-5dc24f91-ceec-4ef5-af82-7be8a0424f82.png)
+
+### Discussion on Difference:
+There are different traits being looked at for high rank and low rank. High rank has a lower amount of players and they are also playing the game differently than lower ranked players. In order to make sense of the features we need some understanding of the game. 
+
+**The Top Features for Low Rank:**
+
+Bounty Level
+
+Damage Dealt To Buildings 
+
+Assists - Deaths - Damage Dealt To Objectives  
 
 
+**The Top Features for High Rank:**
 
+Bounty Level
+
+Assists - Damage Dealt To Objectives  
+
+Deaths - Total Time Spent Dead - Damage Dealt To Buildings
+
+  
+The values and the things you can get away between the ranks is quite different. The decision tree takes different steps when predicting high rank players winning.
 
 # Communication of Results
 
-When is comes to determining if a player is a winner or not it is clear that turret takedowns are the most important. This makes a lot of sense because that is the only way to win a game of League of Legends without a surrender. When we get rid of that, the predictions get significantly worse by dropping 13%. League of Legends is a very complicated game for a computer to understand having countless of variables that can determine a winners and losers. I also went into Riot's API and how they have so much information available to all players. This information is so potent that op.gg (an extremely popular site which stores every single players stats and match history) is not only entirely reliant on this robust API but also directly supported by Riot. Most the data collection required days of waiting for results given an extremely large sample size of 10k games with 100k players. 
+When is comes to determining if a player is a winner or not it is clear that turret takedowns are the most important. This makes a lot of sense because that is the only way to win a game of League of Legends without a surrender. When we get rid of that, the predictions get significantly worse by dropping 13%. League of Legends is a very complicated game for a computer to understand having countless of variables that can determine a winners and losers. I also went into Riot's API and how they have so much information available to all players. This information is so potent that op.gg (an extremely popular site which stores every single players stats and match history) is not only entirely reliant on this robust API but also directly supported by Riot. Most the data collection required days of waiting for results given an extremely large sample size of 10k games with 100k players. We also saw that rank is an important detail to decide which is most important feature. 
