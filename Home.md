@@ -55,19 +55,30 @@ We took a 28k sample of the data and as shown most players are in Bronze. League
 
 The graph above shows for the players who got the achievement as percentage of those players winning. The most impressive achievements offer high win-rates if achieved in a game. Let's place them next to rarity. 
 
-![image](https://user-images.githubusercontent.com/112825860/207821909-03e126bf-efa3-4579-82d9-2f9cb7fc07d5.png)
+![image](https://user-images.githubusercontent.com/112825860/207823108-280ea3d5-5d5f-4669-8743-b96944cb8f3f.png)
 
 It is interesting to note Quadra, Penta, and Legendary kills boasts higher win rates the the predictions made in the decision tree. Despite being extremely rare, looking for these achievements is a good way to determine whether a player won or not. 
 
 Here's the code to make those graphs:
+
 ![image](https://user-images.githubusercontent.com/112825860/207822486-81949fe1-6637-49d5-8718-1ce86a4e7570.png)
+
 ![image](https://user-images.githubusercontent.com/112825860/207822570-b2223221-a980-42b5-80a1-5a98b780987d.png)
+
 ![image](https://user-images.githubusercontent.com/112825860/207822623-da6ceaee-751c-410a-9a27-d2fe44d346a1.png)
+
 ![image](https://user-images.githubusercontent.com/112825860/207822680-bc8dc374-6143-4486-af8a-753e4edaad88.png)
+
 ![image](https://user-images.githubusercontent.com/112825860/207822781-ee61ef08-22a7-4b44-a629-873f4ea01adf.png)
+
 ![image](https://user-images.githubusercontent.com/112825860/207822850-ba9682e6-528e-429b-bb27-fe3da8999a89.png)
 
 
+# Hypothesis testing
+
+![image](https://user-images.githubusercontent.com/112825860/207824789-4e1c6474-91f6-4a86-a145-6683745b1250.png)
+
+![image](https://user-images.githubusercontent.com/112825860/207825555-1388fa16-e7d0-4172-97a5-ecf42a872b24.png)
 
 
 
