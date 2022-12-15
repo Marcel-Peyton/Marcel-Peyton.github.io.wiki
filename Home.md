@@ -26,4 +26,9 @@ Before we start to put all the features inside the a decision tree , we have to 
 ![image](https://user-images.githubusercontent.com/112825860/207816999-b1ffbd59-e205-436c-b57a-5703224d8510.png)
 ![image](https://user-images.githubusercontent.com/112825860/207817050-411b0e57-0519-4198-b750-b430f7cbc4b7.png)
 
-  
+We can see from these features the most important feature is turrets being destroyed. It happens up and down the decision tree with different values for the turrets being destroyed. For experienced League Of Legends players, Turrets must be destroyed in order to win the game so it becomes obvious who is winning based solely on who has more points. It is effectively like predicting who won a Basketball Game by showing the final score. That's why the prediction is so high at 93%. I think it fairer and more useful to remove turrets from the decision which is what I have done for the second decision tree
+
+ ### Improved Decision Tree
+Here's the features we removed everything else is the same as the first. 
+![image](https://user-images.githubusercontent.com/112825860/207818197-a814c3d6-329e-4f08-8db4-9be9825612ed.png)
+
