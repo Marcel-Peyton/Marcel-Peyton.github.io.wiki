@@ -19,6 +19,6 @@ We still don't have all the information possible. Individual players have ranks 
 
 Before we start to put all the features inside the a decision tree , we have to first remove useless features. There's alot of features and a few we don't need. There's some redundant win features such as taking down the nexus which would make it clear who won much like the win binary flag. Other features are also redundant such as turret takedown vs turret kills vs team turret takedowns. To get a good decision tree is very important to clean up these features. Right now is fine, we will continue to make the tree. 
 
-## First Decision Tree
+### First Decision Tree
 ![image](https://user-images.githubusercontent.com/112825860/207816567-eb834b4c-ab03-4ac5-bea3-182169839661.png)
   
