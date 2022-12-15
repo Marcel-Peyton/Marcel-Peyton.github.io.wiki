@@ -86,5 +86,6 @@ This should be simple with sklearn:
 
 ![image](https://user-images.githubusercontent.com/112825860/207828604-efeec553-1608-4203-8cd7-7f308f6ad090.png)
 
+# Communication of Results
 
-
+When is comes to predicting 
