@@ -21,4 +21,9 @@ Before we start to put all the features inside the a decision tree , we have to 
 
 ### First Decision Tree
 ![image](https://user-images.githubusercontent.com/112825860/207816567-eb834b4c-ab03-4ac5-bea3-182169839661.png)
+![image](https://user-images.githubusercontent.com/112825860/207816875-f547177e-59fc-4075-b304-8423aaefdd55.png)
+
+![image](https://user-images.githubusercontent.com/112825860/207816999-b1ffbd59-e205-436c-b57a-5703224d8510.png)
+![image](https://user-images.githubusercontent.com/112825860/207817050-411b0e57-0519-4198-b750-b430f7cbc4b7.png)
+
   
